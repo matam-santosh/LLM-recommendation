@@ -1,0 +1,11 @@
+# Node.js dependencies
+frontend/node_modules/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+

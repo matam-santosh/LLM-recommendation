@@ -1,0 +1,215 @@
+.app {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .app-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .app-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  @media (min-width: 768px) {
+    .app-content {
+      grid-template-columns: 300px 1fr;
+    }
+    
+    .recommendations-section {
+      grid-column: 1 / -1;
+    }
+  }
+  
+  .user-section {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  .catalog-section,
+  .recommendations-section {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  .get-recommendations-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+  }
+  
+  .get-recommendations-btn:hover {
+    background-color: #357ae8;
+  }
+  
+  .get-recommendations-btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+  }
+
+  .catalog-container {
+    padding: 20px;
+  }
+  
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  
+  .product-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+    background: #fff;
+  }
+  
+  .product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  
+  .product-image {
+    max-width: 100%;
+    border-radius: 5px;
+  }
+  
+  .viewed {
+    border: 2px solid #4CAF50;
+    background: #f9fff9;
+  }
+  
+  .viewed-label {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 2px 6px;
+    font-size: 12px;
+    color: #fff;
+    background-color: #4CAF50;
+    border-radius: 4px;
+  }
+  
+  .preferences-container {
+    margin: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+  }
+  
+  .preference-section {
+    margin-bottom: 15px;
+  }
+  
+  .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .recommendations-container {
+    margin: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fefefe;
+  }
+  
+  .recommendations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+  }
+  
+  .recommendation-card {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  .recommendation-card h4 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+  }
+  
+  .explanation {
+    font-style: italic;
+    color: #555;
+    margin-top: 8px;
+  }
+  
+  .loading-text {
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  .empty-text {
+    color: #888;
+    font-style: italic;
+  }
+  
+  .history-container {
+    margin: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+  }
+  
+  .history-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0;
+  }
+  
+  .history-item {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .history-item span {
+    font-weight: bold;
+  }
+  
+  .clear-btn {
+    margin-top: 10px;
+    padding: 6px 12px;
+    border: none;
+    background-color: #ff4d4f;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .clear-btn:hover {
+    background-color: #e63946;
+  }
+  
+  .error-text {
+    color: #d9534f;
+    font-weight: bold;
+  }
+  
+  
+
+  
+  /* You'll need to add more styling as you implement the components */
